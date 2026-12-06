@@ -78,7 +78,7 @@ wire-tpp train --dataset K5_C5 --seed 0 --backbone cotic
 trains the model on `data/K5_C5` with the settings of the paper for this dataset
 (`protocols.py`) and writes the run to `runs/wire_tpp/full_cotic_K5_C5_s0`. After every
 validation it prints the step, the validation NLL per unit of time, the ARI of the clusters
-against the labels (0 where the data has none) and the seconds since the last validation; at the
+against the labels (-1 where the data has none) and the seconds since the last validation; at the
 end it prints the test scores of the state with the least validation NLL.
 
 | option | meaning |
