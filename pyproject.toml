@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wire-tpp"
+version = "1.0.0"
+description = "Wishart individual random effects in mixtures of neural temporal point processes"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "numpy>=2.0,<3",
+  "pandas>=2.2,<3",
+  "pyarrow>=15",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+  "torch>=2.6,<3",
+]
+
+[project.scripts]
+wire-tpp = "wire_tpp.cli:main"
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["wire_tpp*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["tmp", "runs", "data", "preserved", "papers"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

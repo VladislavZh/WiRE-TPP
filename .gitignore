@@ -1,0 +1,36 @@
+.venv/
+.idea/
+.mplconfig/
+.ruff_cache/
+$build/
+debug.log
+tmp/
+artifacts/
+output/
+outputs/
+data/
+runs/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.chart-data-*/
+
+# Private research workspace; not part of the source distribution.
+/AGENTS.md
+/.agents/
+/preserved/
+/docs/
+/papers/
+
+# Baseline implementations remain private.
+/src/wire_tpp/baselines/
+/tests/test_baselines.py
+
+# Where the stored runs of the paper lie on the author's machine.
+/configs/paper_runs.json
+
+# Build outputs and distribution metadata.
+/build/
+/dist/
