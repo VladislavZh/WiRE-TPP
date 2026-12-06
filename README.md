@@ -27,8 +27,8 @@ Python 3.11 or 3.12. Install the PyTorch build for your GPU first
 ([pytorch.org](https://pytorch.org/get-started/locally/)), then the package:
 
 ```bash
-git clone https://github.com/VladislavZh/WiRETPP.git
-cd WiRETPP
+git clone https://github.com/VladislavZh/WiRE-TPP.git
+cd WiRE-TPP
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install torch --index-url https://download.pytorch.org/whl/cu126
