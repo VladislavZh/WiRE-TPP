@@ -281,8 +281,7 @@ class RealDataset:
 REAL_DATASETS = {
     "retweet": RealDataset("retweet", True),
     "amazon": RealDataset("amazon", True),
-    # StackOverflow with one representative of every repeated history (leakage-free split)
-    "so": RealDataset("real_unique_20260908/so", False),
+    "so": RealDataset("so", False),
 }
 
 
